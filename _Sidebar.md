@@ -1,3 +1,5 @@
-[Home](https://github.com/DanielvandeVelde/frontend-data/wiki/Little-big-things)
-[Home](https://github.com/DanielvandeVelde/frontend-data/wiki/Little-big-things)
-[Home](https://github.com/DanielvandeVelde/frontend-data/wiki/Little-big-things)
+[Home](https://github.com/DanielvandeVelde/frontend-data/wiki)   
+[Kennismaking](https://github.com/DanielvandeVelde/frontend-data/wiki/Kennismaking)   
+[Start](https://github.com/DanielvandeVelde/frontend-data/wiki/Start)   
+[Topojson](https://github.com/DanielvandeVelde/frontend-data/wiki/Topojson)   
+[Little big things](https://github.com/DanielvandeVelde/frontend-data/wiki/Little-big-things)   
