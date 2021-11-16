@@ -30,7 +30,7 @@ Update is om al bestaande elementen te updaten.
   enter => 
     enter
       .append('rect')
-      .style('fill', 'white),
+      .style('fill', 'white'),
   update =>
     update.style('fill', 'blue')
 )
@@ -46,4 +46,4 @@ Exit is voor het verwijderen van elementen. Hier moet net zoals bij de andere fu
   exit => exit.remove()
 )
 ```
-Voornamelijk om het geheel compleet te hebben voor overzichtelijkheid maar natuurlijk ook omdat het verwijderen van elementen onderdeel is van deze opdracht. Het gebruik van de update zowel als de exit functie is volledig optioneel. Het gebruik van de update en exit functies is voornamelijk voor het toevoegen van transities aan deze selecties.
+Voornamelijk om het geheel compleet te hebben voor overzichtelijkheid maar natuurlijk ook omdat het verwijderen van elementen onderdeel is van deze opdracht. Het gebruik van de update zowel als de exit functie is volledig optioneel. Het gebruik van de update en exit functies is voornamelijk voor het toevoegen van transities aan deze selecties. Deze kunnen gebruikt worden bij de enter, update en de exit functies. Ik zelf heb op het moment van schrijven nog geen plekken waar ik dit gebruik.
