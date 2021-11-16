@@ -39,7 +39,7 @@ Elk vierkant wat hier toegevoegd word zal wit zijn. Al bestaande elementen die w
 
 ### Exit
 Exit is voor het verwijderen van elementen. Hier moet net zoals bij de andere functies een selectie worden teruggegeven. Voor de exit gebruik ik in mijn opdracht enkel:
-```
+```js
 .join (
   enter => enter,
   update => update,
