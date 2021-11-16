@@ -38,7 +38,7 @@ Update is om al bestaande elementen te updaten.
 Elk vierkant wat hier toegevoegd word zal wit zijn. Al bestaande elementen die worden geupdated en krijgen vervolgens een blauwe kleur.
 
 ### Exit
-Exit is voor het verwijderen van elementen. Hier moet net zoals bij de andere functies een selectie worden teruggegeven. Voor de exit gebruik ik in mijn opdracht enkel:
+Exit is voor het verwijderen van elementen. Hier moet net zoals bij de andere functies een selectie worden teruggegeven. Op deze selectie roep ik `.remove()` aan omdat deze anders op de pagina blijven staan. Voor de exit gebruik ik in mijn opdracht enkel:
 ```js
 .join (
   enter => enter,
@@ -46,4 +46,4 @@ Exit is voor het verwijderen van elementen. Hier moet net zoals bij de andere fu
   exit => exit.remove()
 )
 ```
-Voornamelijk om het geheel compleet te hebben voor overzichtelijkheid maar natuurlijk ook omdat het verwijderen van elementen onderdeel is van deze opdracht. Het gebruik van de update zowel als de exit functie is volledig optioneel. Natuurlijk moet je aangeven welke elementen worden toegevoegd maar wanneer je dit doet kan je het huidige element overschrijven zodat oude elementen worden verwijderd. Het gebruik van de update en exit functies is voornamelijk voor het toevoegen van transities aan deze selecties.
+Voornamelijk om het geheel compleet te hebben voor overzichtelijkheid maar natuurlijk ook omdat het verwijderen van elementen onderdeel is van deze opdracht. Het gebruik van de update zowel als de exit functie is volledig optioneel. Het gebruik van de update en exit functies is voornamelijk voor het toevoegen van transities aan deze selecties.
