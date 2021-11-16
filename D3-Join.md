@@ -44,5 +44,6 @@ Exit is voor het verwijderen van elementen. Hier moet net zoals bij de andere fu
   enter => enter,
   update => update,
   exit => exit.remove()
+)
 ```
 Voornamelijk om het geheel compleet te hebben voor overzichtelijkheid maar natuurlijk ook omdat het verwijderen van elementen onderdeel is van deze opdracht. Het gebruik van de update zowel als de exit functie is volledig optioneel. Natuurlijk moet je aangeven welke elementen worden toegevoegd maar wanneer je hier nieuwe elementen aan toevoegd worden oude elementen automatisch verwijderd. Het gebruik van de update en exit functies is voornamelijk voor het toevoegen van transities aan deze selecties.
