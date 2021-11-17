@@ -39,7 +39,7 @@ Voor het weergeven van de raket op de kaart gebruik ik wederom `d3.geoMercator()
 
 
 ```js
-const dataArray = Object.keys(data).map(key => ({ [key]: data[key] }))
+const informationData = Object.keys(data).map(key => ({ [key]: data[key] }))
 ```
 Voor de data die als informatie weergegeven worden naast de kaart gebruik ik een een `.map`.  
 Ik vraag het object op en map over alle keys die daar in zitten (in bovenstaand voorbeeld zijn dat dingen zoals 'name' en 'id'.
