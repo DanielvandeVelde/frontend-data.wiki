@@ -31,3 +31,15 @@ Een voorbeeld van de response die ik krijg is:
   "units": "kilometers"
 }
 ```
+
+Deze data sla ik tijdelijk op in een array om de graden en de hoek uit te rekenen van waar de ISS heen gaat. 
+Hiervoor gebruik ik een berekening die ik heb gevonden na flink te zoeken op StackOverflow. 
+
+Voor het weergeven van de raket op de kaart gebruik ik wederom `d3.geoMercator()` om de lengte- en breedtegraden in te vullen zodat deze geplot kunnen worden voor een bolvormige wereld in een mercator-projectie in plaats van een plat vierkantje wat ik weergeef.  
+
+Voor de data die als informatie weergegeven worden naast de kaart gebruik ik een een `.map`.  
+Ik vraag het object op en map over alle keys die daar in zitten (in bovenstaand voorbeeld zijn dat dingen zoals 'name' en 'id'.
+Aan de hand daarvan vraag ik de waarde op en stop ik die daar bij in.  
+In plaats van een array met 1 object met vele waardes krijg je een enkele array met elke key en waarde in een los object.  
+Op deze manier kan ik er met D3 makkelijk overheen loopen.  
+Natuurlijk zijn er gigantisch veel manieren om dit te doen, maar heb ik voor deze gekozen omdat ik het leuk vond om Object.keys te gebruiken :-)
