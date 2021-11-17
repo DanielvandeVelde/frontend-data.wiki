@@ -2,7 +2,7 @@
 Omdat ik meer dan 1 datapunt wil hebben sla ik tijdelijk data op. 
 In het bestand `data.js` heb ik een globale veriabele genaamd dataArray, wat zoals de naam al zegt een array is met de opgehaalde data. Wanneer ik data binnen krijg `.push` ik deze direct in deze array. Wanneer ik meer dan 2 van deze datapunten heb verwijder ik de eerste met behulp van `.shift` wat de eerste waarde uit een array verwijderd.  
 Op deze manier is mijn array nooit langer dan twee, blijft elk stuk opgehaalde data ook maximaal twee iteraties en heb ik altijd de twee nieuwste datapunten in deze array zitten. 
-Hier gebruik ik ook een ternary operator, `dataArray.length >= 3 ? dataArray.shift() : null` als een meer fancy manier van een IF-statement.     
+Hier gebruik ik ook een ternary operator, ```js dataArray.length >= 3 ? dataArray.shift() : null``` als een meer fancy manier van een IF-statement.     
   
   
 ### Hoek
