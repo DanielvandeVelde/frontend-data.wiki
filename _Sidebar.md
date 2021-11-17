@@ -2,5 +2,6 @@
 [Kennismaking](https://github.com/DanielvandeVelde/frontend-data/wiki/Kennismaking)   
 [Start](https://github.com/DanielvandeVelde/frontend-data/wiki/Start)   
 [Topojson](https://github.com/DanielvandeVelde/frontend-data/wiki/Topojson)   
+[Data](https://github.com/DanielvandeVelde/frontend-data/wiki/Data)   
 [D3 Join](https://github.com/DanielvandeVelde/frontend-data/wiki/D3-Join)   
 [Little big things](https://github.com/DanielvandeVelde/frontend-data/wiki/Little-big-things)   
