@@ -37,6 +37,10 @@ Hiervoor gebruik ik een berekening die ik heb gevonden na flink te zoeken op Sta
 
 Voor het weergeven van de raket op de kaart gebruik ik wederom `d3.geoMercator()` om de lengte- en breedtegraden in te vullen zodat deze geplot kunnen worden voor een bolvormige wereld in een mercator-projectie in plaats van een plat vierkantje wat ik weergeef.  
 
+
+```js
+const dataArray = Object.keys(data).map(key => ({ [key]: data[key] }))
+```
 Voor de data die als informatie weergegeven worden naast de kaart gebruik ik een een `.map`.  
 Ik vraag het object op en map over alle keys die daar in zitten (in bovenstaand voorbeeld zijn dat dingen zoals 'name' en 'id'.
 Aan de hand daarvan vraag ik de waarde op en stop ik die daar bij in.  
