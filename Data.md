@@ -46,4 +46,4 @@ Ik vraag het object op en map over alle keys die daar in zitten (in bovenstaand 
 Aan de hand daarvan vraag ik de waarde op en stop ik die daar bij in.  
 In plaats van een array met 1 object met vele waardes krijg je een enkele array met elke key en waarde in een los object.  
 Op deze manier kan ik er met D3 makkelijk overheen loopen.  
-Natuurlijk zijn er gigantisch veel manieren om dit te doen, maar heb ik voor deze gekozen omdat ik het leuk vond om Object.keys te gebruiken :-)
+Natuurlijk zijn er gigantisch veel manieren om dit te doen, maar dit voelde als de meest correcte manier om de 'lengte' van het object te krijgen,  
